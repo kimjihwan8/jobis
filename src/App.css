@@ -1,0 +1,56 @@
+.react-calendar {
+  max-width: 1200px;
+  margin: 2rem auto;
+  border: none;
+  border-radius: 1rem;
+  background: #fff;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  font-family: 'Arial', sans-serif;
+}
+
+.react-calendar__navigation {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem;
+  background: #4a90e2;
+  color: white;
+  border-top-left-radius: 1rem;
+  border-top-right-radius: 1rem;
+
+}
+
+.react-calendar__navigation button {
+  background: none;
+  color: white;
+  font-weight: bold;
+  font-size: 1rem;
+  border: none;
+  cursor: pointer;
+}
+
+.react-calendar__month-view__weekdays {
+  text-align: center;
+  background: #f0f4f8;
+  font-weight: bold;
+  color: #555;
+  font-size: 1.1rem;
+  padding: 0.5rem 0;
+}
+
+.react-calendar__tile {
+  height: 80px;             /* 날짜 칸 높이 */
+  font-size: 1.2rem;        /* 날짜 숫자 크기 */
+  padding: 1rem;           
+  text-align: center;
+  background: none;
+  border-radius: 0.7rem;
+  transition: background 0.2s ease;
+  margin: 5px;
+}
+
+.react-calendar__tile--now {
+  background: #ffeb3b;
+  color: black;
+  font-weight: bold;
+}
